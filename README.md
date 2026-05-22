@@ -1,3 +1,3 @@
-# Cofre Digital
+# Cofre digital
 
-## Meu cofre
+## Meu Cofre
